@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flores ASCII — Para Ti</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="sceneCanvas" aria-label="Ramo de flores animado en arte ASCII"></canvas>
+
+  <header class="dedication-top" id="topLabel"></header>
+
+  <footer class="bottom-overlay">
+    <p class="phrase" id="phraseText" aria-live="polite"></p>
+    <p class="signature" id="signatureText"></p>
+  </footer>
+
+  <audio id="bgMusic" src="room.mp3" loop preload="auto"></audio>
+
+  <div class="audio-controls">
+    <button
+      id="audioToggle"
+      class="audio-toggle"
+      type="button"
+      aria-label="Activar o pausar música"
+    >
+      ♪ Activar música
+    </button>
+    <button
+      id="audioFileBtn"
+      class="audio-file-btn"
+      type="button"
+      title="Cargar MP3 (Room - Jihyo)"
+      aria-label="Cargar archivo MP3 de Room de Jihyo"
+    >
+      📂
+    </button>
+    <input id="audioFileInput" type="file" accept="audio/*" hidden />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
